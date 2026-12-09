@@ -1,0 +1,6 @@
+{
+  "name": "PulseGrid AI — Business Automation Analytics",
+  "description": "Real-time cyberpunk business analytics dashboard synced with Google Sheets and n8n automation workflows.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
